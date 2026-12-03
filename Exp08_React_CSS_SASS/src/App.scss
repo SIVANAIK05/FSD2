@@ -1,0 +1,44 @@
+
+$primary-color: #2563eb;
+$background-color: #f1f5f9;
+$text-color: #1e293b;
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: $background-color;
+}
+
+.container {
+    text-align: center;
+    padding: 30px;
+
+    h1 {
+        color: $primary-color;
+    }
+}
+
+.student-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.student-card {
+    background: white;
+    color: $text-color;
+    padding: 20px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+    h2 {
+        color: $primary-color;
+    }
+
+    &:hover {
+        transform: translateY(-5px);
+        transition: 0.3s;
+    }
+}
