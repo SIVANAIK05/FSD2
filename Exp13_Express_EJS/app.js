@@ -16,7 +16,7 @@ const students = [
 
 // Display student data
 app.get('/', (req, res) => {
-    res.render('students', {
+    res.render('student', {
         title: 'Student Information',
         students: students
     });
